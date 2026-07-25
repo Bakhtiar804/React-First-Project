@@ -1,0 +1,38 @@
+.inp-flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-box{
+    position: relative;
+    width: 450px;
+}
+
+.search-box input{
+    width: 100%;
+    padding: 15px 55px 15px 20px; /* right side icon ke liye space */
+    border-radius: 20px;
+    font-size: 17px;
+    border: 1px solid #ccc;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.search-box input:focus{
+    border-color: rgb(0, 0, 56);
+}
+
+.svg-search{
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    fill: white; /* icon white */
+    background: #0f172a; /* dark circle/background */
+    padding: 8px;
+    border-radius: 20px;
+    pointer-events: none;
+}

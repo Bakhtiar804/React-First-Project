@@ -1,0 +1,10 @@
+.footer-div{
+    height: 80px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 26, 64);
+    color: rgb(253, 253, 254);
+    font-style: oblique;
+}

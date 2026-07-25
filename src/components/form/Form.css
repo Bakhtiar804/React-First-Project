@@ -1,0 +1,43 @@
+.form-parent{
+    width: 60%;
+    margin: 0 auto;
+    background-color: rgb(23, 23, 72);
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 25px 0;
+}
+
+input , textarea , button{
+    border: 1px solid #01183e;
+    background-color: rgb(59, 59, 100);
+    color: white;
+    width: 80%;
+    padding: 10px;
+    border-radius: 14px;
+    margin: 7px;
+}
+
+button{
+    background-color: #181e29;
+    border-radius: 11px;
+    text-align: center;
+    margin-left: 20px;
+}
+
+.contact-description{
+   
+    font-size: 18px;
+    margin-bottom: 20px;
+    width: 80%;
+}
+
+.contact-title{
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    
+}

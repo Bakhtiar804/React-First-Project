@@ -1,0 +1,43 @@
+.d-flex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  /* background: linear-gradient(#28039B,#08044E); */
+  width: 90%;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.developer-image{
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  border: 5px solid #02002c;
+    animation: rotate 10s linear infinite;
+}
+
+.my-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 50px 0px;
+}
+
+.search-inp{
+    display: flex;
+    justify-content: center;
+    
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
